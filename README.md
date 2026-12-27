@@ -17,6 +17,13 @@ I solve business and financial analytics problems using Python, SQL, statistics 
 | [Demand forecasting & inventory planning](https://github.com/BhagyashriLakhadive/projects/tree/main/portfolio-case-studies/demand-forecasting-inventory/) | Time-series model comparison and inventory decision support. |
 | [Recruitment document understanding](https://github.com/BhagyashriLakhadive/projects/tree/main/portfolio-case-studies/recruitment-rag-demo/) | Evidence-linked document retrieval and a public reference prototype. |
 
+## Engineering demos
+
+- [Demand forecasting service](https://github.com/BhagyashriLakhadive/projects/tree/main/portfolio-case-studies/forecasting-service/) — SQL, chronological ML, FastAPI, testing, Docker and optional MLflow.
+- [Document question answering](https://github.com/BhagyashriLakhadive/projects/tree/main/portfolio-case-studies/document-rag-service/) — retrieval evaluation, evidence and citations, FastAPI, optional local Qdrant and Ollama.
+
+Both are synthetic-data reference implementations; see their README files for verification and limitations.
+
 ## Technical skills
 
 - **Data and statistics:** Python, SQL, pandas, NumPy, SciPy, statistical inference
